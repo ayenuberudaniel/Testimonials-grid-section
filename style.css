@@ -1,0 +1,140 @@
+:root {
+  --purple-300: hsl(264, 82%, 80%);
+  --purple-500: hsl(263, 55%, 52%);
+  --white: hsl(0, 0%, 100%);
+  --grey-500: hsl(217, 19%, 35%);
+  --dark-blue: hsl(219, 29%, 14%);
+  --page-bg: hsl(0, 0%, 96%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--page-bg);
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 25rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.card {
+  padding: 2rem;
+  border-radius: 8px;
+  background-color: var(--white);
+  color: var(--grey-500);
+  box-shadow: 40px 60px 50px -47px hsla(217, 19%, 35%, 0.25);
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1rem;
+  align-items: center;
+}
+
+.profile img {
+  grid-row: span 2;
+  width: 2rem;
+  border-radius: 50%;
+}
+
+.name,
+.role {
+  margin: 0;
+}
+
+.role {
+  font-size: 0.6875rem;
+  opacity: 0.7;
+}
+
+h2 {
+  margin: 1rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.quote {
+  margin: 0;
+  opacity: 0.75;
+}
+
+.daniel {
+  background: var(--purple-500) url("./images/bg-pattern-quotation.svg")
+    no-repeat top right 3.75rem;
+  color: var(--white);
+}
+
+.daniel img {
+  border: 2px solid var(--purple-300);
+}
+
+.jonathan {
+  background-color: var(--grey-500);
+  color: var(--white);
+}
+
+.patrick {
+  background-color: var(--dark-blue);
+  color: var(--white);
+}
+
+.patrick img {
+  border: 2px solid var(--purple-500);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.attribution {
+  padding: 1rem;
+  font-size: 0.6875rem;
+  text-align: center;
+}
+
+@media (min-width: 62em) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "daniel   daniel  jonathan kira"
+      "jeanette patrick patrick  kira";
+    column-gap: 2rem;
+    max-width: 72.625rem;
+  }
+
+  .daniel {
+    grid-area: daniel;
+  }
+  .jonathan {
+    grid-area: jonathan;
+  }
+  .jeanette {
+    grid-area: jeanette;
+  }
+  .patrick {
+    grid-area: patrick;
+  }
+  .kira {
+    grid-area: kira;
+  }
+}
