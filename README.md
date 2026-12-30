@@ -13,7 +13,7 @@ My solution to the [Testimonials grid section challenge on Frontend Mentor]
 ## Links
 
 - Solution: https://github.com/ayenuberudaniel/testimonials-grid-section
-- Live site: paste-your-vercel-link
+- Live site: https://ayenuberu-testimonials-grid-section.vercel.app/
 
 ## Built with
 
